@@ -2,7 +2,6 @@
 terra cotta #E07A5F
 deep slate blue #3D405B
 
-*/
 /******************************PERSONAL*************************************/
 * {
     font-family: sans-serif, serif;
@@ -26,14 +25,31 @@ body {
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 40px 20px;
-    background-color: #f9fafb;
+    /* background-color: #f9fafb; */
+    background-color: #f4f7f6;
     color: var(--text-main);
+}
+
+/* body {
+    
+    color: #333;
+    padding: 2rem;
+} */
+
+/* header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+} */
+
+header h1 {
+    font-size: 2.2rem;
+    color: #1a252f;
 }
 
 
 /*********************HEADER******************************/
 
-header {
+/* header {
     display: grid;
     grid-template-columns: 24px auto 44px;
     padding: 5px 0 5px 10px;
@@ -43,7 +59,7 @@ header {
     background-color: #eee;
     font-weight: 700;
     align-items: end;
-}
+} */
 
 header img {
     display: block;
@@ -197,7 +213,7 @@ footer {
 }
 
 
-.card {
+/* .card {
     border-width: 1px;
     border-style: solid;
     border-color: rgb(21, 66, 96);
@@ -208,7 +224,7 @@ footer {
     border-radius: 5px;
     font-weight: bolder;
 
-}
+} */
 
 
 /****************************************************************/
@@ -248,18 +264,18 @@ footer {
     border-color: #d1d5db;
 }
 
-.active {
+/* .active {
     background-color: var(--primary);
     color: #ffffff;
     border-color: var(--primary);
-}
+} */
 
 /* Grid Display Styling */
-.grid {
+/* .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 25px;
-}
+} */
 
 /* Course Item Cards */
 section {
@@ -326,7 +342,7 @@ header span {
 
 /****************HAMBURGER NAVIGATION*****************/
 
-.hamburger {
+/* .hamburger {
     background: none;
     border: none;
     color: purple;
@@ -344,10 +360,10 @@ header span {
     content: "\00D7";
 
 
-}
+} */
 
 /*****************************NAVIGATION**************************/
-.navigation {
+/* .navigation {
     display: none;
     background-color: #154260;
     align-items: center;
@@ -382,12 +398,12 @@ header span {
 
 .navigation a:hover {
     background-color: palegreen;
-}
+} */
 
 
 /**********************FOOTER***************************/
 
-footer {
+/* footer {
     background-color: #eee;
     padding: 1rem 10px;
     text-align: center;
@@ -400,9 +416,9 @@ footer {
     column-gap: 8px;
 
 
-}
+} */
 
-.social a {
+/* .social a {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -422,7 +438,7 @@ footer {
     background-color: #ddd;
 
 
-}
+} */
 
 /***************************todays***********************/
 
@@ -435,10 +451,10 @@ footer {
 
 }
 
-button {
+/* button {
     padding: 0.5rem 1rem;
     font-weight: 700;
-}
+} */
 
 
 
@@ -457,9 +473,9 @@ h3 {
 
 }
 
-h3 {
+/* h3 {
     font-size: 1.2rem;
-}
+} */
 
 
 .list {
@@ -504,9 +520,9 @@ img {
     padding: 1rem;
 }
 
-.action-btn:hover {
+/* .action-btn:hover {
     background-color: var(--primary-hover);
-}
+} */
 
 .hero {
     display: flex;
@@ -574,28 +590,7 @@ img {
 
 /***********************14-11-2026 2directory*********/
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
 
-body {
-    background-color: #f4f7f6;
-    color: #333;
-    padding: 2rem;
-}
-
-header {
-    text-align: center;
-    margin-bottom: 2.5rem;
-}
-
-header h1 {
-    font-size: 2.2rem;
-    color: #1a252f;
-}
 
 /* Responsive 3-column grid for 9 items */
 .directory-grid {
@@ -795,6 +790,7 @@ button {
     border-radius: 0.5rem;
     padding: 0.5rem;
     font-size: 1rem;
+    font-weight: 700;
     display: inline-block;
 
 }
@@ -897,18 +893,18 @@ h2 {
     flex-direction: row;
 }
 
-.gold {
+ /* .gold {
     display: block;
     border: 1px solid rgb(0 0 0 /0.2);
     border-radius: 0.5rem;
     margin: 10px;
-    /* background-color: var(--accent2-color); */
+    /* background-color: var(--accent2-color); 
     padding: 10px;
     text-align: center;
     background-color: #95e916;
 
 
-}
+}*/
 
 /*********** dialog box***********************/
 
@@ -963,10 +959,10 @@ h2 {
     color: red;
 }
 
-.Membership {
+/* .Membership {
     display: flex;
     flex-direction: row;
-}
+} */
 
 .gold {
     display: block;
