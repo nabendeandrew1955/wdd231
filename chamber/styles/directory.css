@@ -1005,7 +1005,7 @@ h2 {
 
 
 #company-grid div {
-    margin: 1 rem 8px;
+    margin: 1rem 8px;
     border: 1px solid #999;
     background-color: #eee;
     border-radius: 8px;
@@ -1026,6 +1026,7 @@ h2 {
 
 #company-grid img {
     width: 100%;
+    height:auto;
     grid-area: photo;
 }
 
