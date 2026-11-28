@@ -56,6 +56,7 @@ header span {
     font-size: 1.2rem;
     color: #3D405B;
 }
+
 main {
     gap: 1rem;
     max-width: 900px;
@@ -116,6 +117,7 @@ h1 {
 .hamburger.show::before {
     content: "\00D7";
 }
+
 /*****************************NAVIGATION**************************/
 .navigation {
     display: none;
@@ -572,474 +574,476 @@ img {
 
 /***********************14-11-2026 2directory*********/
 
- * {
-     box-sizing: border-box;
-     margin: 0;
-     padding: 0;
-     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
- }
-
- body {
-     background-color: #f4f7f6;
-     color: #333;
-     padding: 2rem;
- }
-
- header {
-     text-align: center;
-     margin-bottom: 2.5rem;
- }
-
- header h1 {
-     font-size: 2.2rem;
-     color: #1a252f;
- }
-
- /* Responsive 3-column grid for 9 items */
- .directory-grid {
-     display: grid;
-     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-     gap: 1.5rem;
-     max-width: 1200px;
-     margin: 0 auto;
- }
-
- .card {
-     background: #ffffff;
-     border-radius: 10px;
-     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-     overflow: hidden;
-     display: flex;
-     flex-direction: column;
-     transition: transform 0.2s ease;
- }
-
- .card:hover {
-     transform: translateY(-5px);
- }
-
- .card img {
-     width: 100%;
-     height: 180px;
-     object-fit: cover;
-     background-color: #e2e8f0;
- }
-
- .card-content {
-     padding: 1.5rem;
-     display: flex;
-     flex-direction: column;
-     flex-grow: 1;
- }
-
- .card-header {
-     display: flex;
-     justify-content: space-between;
-     align-items: flex-start;
-     gap: 10px;
-     margin-bottom: 1rem;
- }
-
- .card-header h2 {
-     font-size: 1.25rem;
-     color: #1a252f;
- }
-
- /* Membership Badges */
- .badge {
-     padding: 0.25rem 0.65rem;
-     border-radius: 20px;
-     font-size: 0.75rem;
-     font-weight: bold;
-     text-transform: uppercase;
-     white-space: nowrap;
- }
-
- .badge-member {
-     background-color: #e2e8f0;
-     color: #475569;
- }
-
- .badge-silver {
-     background-color: #f1f5f9;
-     color: #334155;
-     border: 1px solid #94a3b8;
- }
-
- .badge-gold {
-     background-color: #fef3c7;
-     color: #b45309;
-     border: 1px solid #f59e0b;
- }
-
- .info-list {
-     list-style: none;
-     margin-bottom: 1.5rem;
-     font-size: 0.95rem;
-     color: #555;
-     flex-grow: 1;
- }
-
- .info-list li {
-     margin-bottom: 0.5rem;
-     line-height: 1.4;
- }
-
- .btn-website {
-     display: inline-block;
-     text-align: center;
-     background-color: #2563eb;
-     color: #ffffff;
-     text-decoration: none;
-     padding: 0.6rem 1rem;
-     border-radius: 6px;
-     font-weight: 600;
-     font-size: 0.9rem;
-     transition: background-color 0.2s;
- }
-
- .btn-website:hover {
-     background-color: #1d4ed8;
- }
-
- .error-msg {
-     text-align: center;
-     color: #dc2626;
-     font-weight: bold;
-     grid-column: 1 / -1;
- }
-
-
- /*********** form****************************************/
-
- .wf1 fieldset {
-     margin: 2rem 0;
-     border: 1px solid #ddd;
-     border-radius: 6px;
-     padding: .5rem 2%;
- }
-
-
- .wf1 label {
-     display: block;
-     padding-top: 1rem;
-     color: #000;
-     font-size: .9rem;
- }
-
- .wf1 div {
-     padding-top: 1rem;
-     color: #444ba9;
-     font-size: .9rem;
- }
-
- .wf1 input[type="text"],
- .wf1 input[textarea],
- .wf1 input[type="email"],
- .wf1 input[type="url"],
- .wf1 input[type="date"],
- .wf1 input[type="number"],
- .wf1 input[type="tel"],
- .wf1 select {
-     background-color: #eee;
-     display: block;
-     border: solid 1px #999;
-     border-radius: 6px;
-     padding: .75rem;
-     color: #555;
-     width: 100%;
-     max-width: 400px;
-     appearance: none;
- }
-
- .wf1 input[type="radio"],
- .wf1 input[type="checkbox"] {
-     margin-right: 6px;
- }
-
- .wf1 input[type="submit"] {
-     border: none;
-     background-image: linear-gradient(red, rgb(137, 11, 32));
-     color: #fff;
-     border-radius: 6px;
-     padding: .8rem;
-     width: 96%;
-     max-width: 400px;
-     margin: -1rem 2% 2rem 2%;
-     box-shadow: 1px 1px 4px #999;
- }
-
- .wf1 select:required {
-     border-bottom: solid 8px purple;
- }
-
- .wf1 select:required:valid {
-     border-bottom: #95e916;
- }
-
- .wf1 input:required {
-     border-bottom: solid 8px red;
- }
-
- .wf1 input:required:valid {
-     border-bottom: solid 8px green;
- }
-
- button {
-     margin: 1rem;
-     background-color: blue;
-     color: #fff;
-     border: none;
-     border-radius: 0.5rem;
-     padding: 0.5rem;
-     font-size: 1rem;
-     display: inline-block;
-
- }
-
- .card-btn {
-     max-width: 350px;
-     ;
- }
-
- button:hover {
-     background-color: red;
- }
-
- /********************form css*****************************/
- .nabs fieldset {
-     margin: 2rem 0;
-     border: 1px solid #ddd;
-     border-radius: 6px;
-     padding: 0.5rem 2%;
- }
-
- .nabs legend {
-     color: #445ba9;
-     padding: 0 0.5rem;
- }
-
- .nabs label {
-     display: block;
-     padding-top: 1rem;
-     color: #9c2c13;
-     font-size: 0.9rem;
- }
-
- .nabs div {
-     padding-top: 1rem;
-     color: #445ba9;
-     font-size: 0.9rem;
- }
-
- .nabs input[type="text"],
- .nabs input[type="tel"],
- .nabs input[type="email"],
- .nabs input[type="date"],
- .nabs textarea {
-     background-color: #eee;
-     display: block;
-     border: solid 1px #999;
-     border-radius: 6px;
-     padding: 0.75rem;
-     color: #555;
-     width: 100%;
-     max-width: 375px;
-     appearance: none;
- }
-
- .nabs input[type="radio"] {
-     margin-right: 6px;
- }
-
- .nabs input[type="submit"] {
-     border: none;
-     background-image: linear-gradient(red, green);
-     color: #fff;
-     border-radius: 6px;
-     padding: 0.8rem;
-     width: 96%;
-     max-width: 375px;
-     margin: -1rem 2% 2rem 2%;
-     box-shadow: 1px 1px 4px #999;
- }
-
- .nabs input:required {
-     border-bottom: solid 8px red;
- }
-
- .nabs input:required:valid {
-     border-bottom: solid 8px green;
- }
-
- .form {
-     margin: 0 auto;
-     box-sizing: border-box;
-     max-width: 375px;
-     align-content: center;
-     border: 1px solid #eee;
-     border-radius: 6px;
-     background-color: aqua;
- }
-
- h2 {
-
-     padding: 10px;
-
- }
-
- /*******membership************/
-
- .Membership {
-     display: flex;
-     flex-direction: row;
- }
-
- .gold {
-     display: block;
-     border: 1px solid rgb(0 0 0 /0.2);
-     border-radius: 0.5rem;
-     margin: 10px;
-     /* background-color: var(--accent2-color); */
-     padding: 10px;
-     text-align: center;
-     background-color: #95e916;
-
-
- }
-
- /*********** dialog box***********************/
-
- #mydialog {
-     border: 1px solid rgb(0 0 0 / 10%);
-     border-radius: .25rem;
-     padding: 1rem;
-     background-color: burlywood;
-     box-shadow: 0 0 3rem #777;
-     align-self: flex-end;
-     width: 90%;
-     max-width: 600px;
-     transition: background-color 0.2s ease;
- }
-
-
- #mydialog:hover {
-     background-color: goldenrod;
- }
-
- ::backdrop {
-     background-color: rgba(61, 138, 143, 0.758);
- }
-
- #mydialog button {
-     position: absolute;
-     top: 3px;
-     right: 1px;
-     padding: .5rem 1rem;
-     border: 1px solid rgb(0 0 0 / 10%);
- }
-
- #mydialog dv {
-     display: grid;
-     grid-template-columns: auto 44px;
-     background-color: #4f46e5;
-     padding: 5px;
-     border-bottom: #aaa 1px solid;
-
- }
-
-
- #mydialog h2 {
-     margin: 0;
-     color: 275690;
-
- }
-
- #mydialog p {
-     padding: 10px;
-     /* color: var(--border-color); */
-     color: red;
- }
-
- .Membership {
-     display: flex;
-     flex-direction: row;
- }
-
- .gold {
-     display: block;
-     border: 1px solid rgb(0 0 0 /0.2);
-     border-radius: 0.5rem;
-     margin: 10px;
-     /* background-color: var(--accent2-color); */
-     padding: 10px;
-     text-align: center;
-     background-color: #95e916;
-
-
- }
-
-
- .fig #weather-icon {
-     text-transform: capitalize;
-     color: #3a5250;
-     margin: .3rem 0;
- }
-
- /******** thanks.html********/
- #results {
-     background-color: #F4F1DE;
-     padding: 0 1rem;
-     border: 1px solid #E07A5F;
-     border-radius: 6px;
- }
-
- /*******innerhtml imaga*******/
- /* .custom-img {
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #1a252f;
+}
+
+/* Responsive 3-column grid for 9 items */
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #e2e8f0;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.card-header h2 {
+    font-size: 1.25rem;
+    color: #1a252f;
+}
+
+/* Membership Badges */
+.badge {
+    padding: 0.25rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.badge-member {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.badge-silver {
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 1px solid #94a3b8;
+}
+
+.badge-gold {
+    background-color: #fef3c7;
+    color: #b45309;
+    border: 1px solid #f59e0b;
+}
+
+.info-list {
+    list-style: none;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: #555;
+    flex-grow: 1;
+}
+
+.info-list li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.btn-website {
+    display: inline-block;
+    text-align: center;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn-website:hover {
+    background-color: #1d4ed8;
+}
+
+.error-msg {
+    text-align: center;
+    color: #dc2626;
+    font-weight: bold;
+    grid-column: 1 / -1;
+}
+
+
+/*********** form****************************************/
+
+.wf1 fieldset {
+    margin: 2rem 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: .5rem 2%;
+}
+
+
+.wf1 label {
+    display: block;
+    padding-top: 1rem;
+    color: #000;
+    font-size: .9rem;
+}
+
+.wf1 div {
+    padding-top: 1rem;
+    color: #444ba9;
+    font-size: .9rem;
+}
+
+.wf1 input[type="text"],
+.wf1 input[textarea],
+.wf1 input[type="email"],
+.wf1 input[type="url"],
+.wf1 input[type="date"],
+.wf1 input[type="number"],
+.wf1 input[type="tel"],
+.wf1 select {
+    background-color: #eee;
+    display: block;
+    border: solid 1px #999;
+    border-radius: 6px;
+    padding: .75rem;
+    color: #555;
+    width: 100%;
+    max-width: 400px;
+    appearance: none;
+}
+
+.wf1 input[type="radio"],
+.wf1 input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.wf1 input[type="submit"] {
+    border: none;
+    background-image: linear-gradient(red, rgb(137, 11, 32));
+    color: #fff;
+    border-radius: 6px;
+    padding: .8rem;
+    width: 96%;
+    max-width: 400px;
+    margin: -1rem 2% 2rem 2%;
+    box-shadow: 1px 1px 4px #999;
+}
+
+.wf1 select:required {
+    border-bottom: solid 8px purple;
+}
+
+.wf1 select:required:valid {
+    border-bottom: #95e916;
+}
+
+.wf1 input:required {
+    border-bottom: solid 8px red;
+}
+
+.wf1 input:required:valid {
+    border-bottom: solid 8px green;
+}
+
+button {
+    margin: 1rem;
+    background-color: blue;
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+    display: inline-block;
+
+}
+
+.card-btn {
+    max-width: 350px;
+    ;
+}
+
+button:hover {
+    background-color: red;
+}
+
+/********************form css*****************************/
+.nabs fieldset {
+    margin: 2rem 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem 2%;
+}
+
+.nabs legend {
+    color: #445ba9;
+    padding: 0 0.5rem;
+}
+
+.nabs label {
+    display: block;
+    padding-top: 1rem;
+    color: #9c2c13;
+    font-size: 0.9rem;
+}
+
+.nabs div {
+    padding-top: 1rem;
+    color: #445ba9;
+    font-size: 0.9rem;
+}
+
+.nabs input[type="text"],
+.nabs input[type="tel"],
+.nabs input[type="email"],
+.nabs input[type="date"],
+.nabs textarea {
+    background-color: #eee;
+    display: block;
+    border: solid 1px #999;
+    border-radius: 6px;
+    padding: 0.75rem;
+    color: #555;
+    width: 100%;
+    max-width: 375px;
+    appearance: none;
+}
+
+.nabs input[type="radio"] {
+    margin-right: 6px;
+}
+
+.nabs input[type="submit"] {
+    border: none;
+    background-image: linear-gradient(red, green);
+    color: #fff;
+    border-radius: 6px;
+    padding: 0.8rem;
+    width: 96%;
+    max-width: 375px;
+    margin: -1rem 2% 2rem 2%;
+    box-shadow: 1px 1px 4px #999;
+}
+
+.nabs input:required {
+    border-bottom: solid 8px red;
+}
+
+.nabs input:required:valid {
+    border-bottom: solid 8px green;
+}
+
+.form {
+    margin: 0 auto;
+    box-sizing: border-box;
+    max-width: 375px;
+    align-content: center;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    background-color: aqua;
+}
+
+h2 {
+
+    padding: 10px;
+
+}
+
+/*******membership************/
+
+.Membership {
+    display: flex;
+    flex-direction: row;
+}
+
+.gold {
+    display: block;
+    border: 1px solid rgb(0 0 0 /0.2);
+    border-radius: 0.5rem;
+    margin: 10px;
+    /* background-color: var(--accent2-color); */
+    padding: 10px;
+    text-align: center;
+    background-color: #95e916;
+
+
+}
+
+/*********** dialog box***********************/
+
+#mydialog {
+    border: 1px solid rgb(0 0 0 / 10%);
+    border-radius: .25rem;
+    padding: 1rem;
+    background-color: burlywood;
+    box-shadow: 0 0 3rem #777;
+    align-self: flex-end;
+    width: 90%;
+    max-width: 600px;
+    transition: background-color 0.2s ease;
+}
+
+
+#mydialog:hover {
+    background-color: goldenrod;
+}
+
+::backdrop {
+    background-color: rgba(61, 138, 143, 0.758);
+}
+
+#mydialog button {
+    position: absolute;
+    top: 3px;
+    right: 1px;
+    padding: .5rem 1rem;
+    border: 1px solid rgb(0 0 0 / 10%);
+}
+
+#mydialog dv {
+    display: grid;
+    grid-template-columns: auto 44px;
+    background-color: #4f46e5;
+    padding: 5px;
+    border-bottom: #aaa 1px solid;
+
+}
+
+
+#mydialog h2 {
+    margin: 0;
+    color: 275690;
+
+}
+
+#mydialog p {
+    padding: 10px;
+    /* color: var(--border-color); */
+    color: red;
+}
+
+.Membership {
+    display: flex;
+    flex-direction: row;
+}
+
+.gold {
+    display: block;
+    border: 1px solid rgb(0 0 0 /0.2);
+    border-radius: 0.5rem;
+    margin: 10px;
+    /* background-color: var(--accent2-color); */
+    padding: 10px;
+    text-align: center;
+    background-color: #95e916;
+
+
+}
+
+
+.fig #weather-icon {
+    text-transform: capitalize;
+    color: #3a5250;
+    margin: .3rem 0;
+}
+
+/******** thanks.html********/
+#results {
+    background-color: #F4F1DE;
+    padding: 0 1rem;
+    border: 1px solid #E07A5F;
+    border-radius: 6px;
+}
+
+/*******innerhtml imaga*******/
+/* .custom-img {
      width: 300px;
      height: 200px;
      object-fit: cover;
      /* Prevents stretching/distortion 
  } */
 
- /*********** action on javascript element company-grid ******/
+/*********** action on javascript element company-grid ******/
 
- #company-grid div {
+
+
+#company-grid div {
     margin: 1 rem 8px;
     border: 1px solid #999;
     background-color: #eee;
     border-radius: 8px;
     overflow: hidden;
     display: grid;
-    grid-template-areas: 
-    "Name"
-    "photo"
-    "Address"
-    "Description"
-    "url";
- }
+    grid-template-areas:
+        "Name"
+        "photo"
+        "Address"
+        "Description"
+        "url";
+}
 
- #company-grid h2 {
+#company-grid h2 {
     margin: 1rem 10px;
     grid-area: Name;
- }
+}
 
- #company-grid img {
+#company-grid img {
     width: 100%;
     grid-area: photo;
- }
+}
 
- #company-grid div p {
+#company-grid div p {
     margin: 1rem 10px;
     grid-area: Description;
- }
+}
 
- #company-grid div address {
+#company-grid div address {
     margin: 1rem 10px;
     grid-area: Address;
- }
+}
 
- #company-grid div h3 {
-     margin: 1rem 10px;
-     grid-area: url;
- }
+#company-grid div h3 {
+    margin: 1rem 10px;
+    grid-area: url;
+}
