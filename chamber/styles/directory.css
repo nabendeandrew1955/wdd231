@@ -1015,7 +1015,8 @@ img {
     "Name"
     "photo"
     "Address"
-    "Description";
+    "Description"
+    "url";
  }
 
  #company-grid h2 {
@@ -1036,4 +1037,9 @@ img {
  #company-grid div address {
     margin: 1rem 10px;
     grid-area: Address;
+ }
+
+ #company-grid div h3 {
+     margin: 1rem 10px;
+     grid-area: url;
  }

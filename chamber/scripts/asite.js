@@ -3,8 +3,8 @@ import {places} from "../data/discover.mjs";
 //console.log(places)
 
 
-// const gridContainer = document.getElementById('company-grid');
-const gridContainer = document.createElement('#company-grid');
+const gridContainer = document.getElementById('company-grid');
+// const gridContainer = document.createElement("#company-grid");
 
 
 
@@ -65,7 +65,7 @@ async function loadplaces() {
         const desc = document.createElement('p');
         desc.innerHTML = `<strong>Description</strong>: ${place.Description}`;
         card.appendChild(desc);
-        const link = document.createElement('p');
+        const link = document.createElement('h3');
         link.innerHTML = `<a href="${place.url}" target="_blank" rel="noopener noreferrer" class="btn-website">
                                Learn More</a>`;
         card.appendChild(link);
