@@ -1,13 +1,21 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: Arial, Helvetica, sans-serif Georgia, 'Times New Roman', Times, serif Times, serif serif;
+    font-family: Arial, Helvetica, sans-serif Georgia;
     box-sizing: border-box;
 }
 
 
 
 :root {
+    --primary-color: #055a05;
+    /* forest green */
+    --secondary-color: #f4a261;
+    /*warm sand */
+    --accent1-color: #264653;
+    /*dark slate blue */
+    --accent2-color: #e9c46a;
+    /*light golden yellow */
     --primary: #4f46e5;
     --primary-hover: #4338ca;
     --bg-dark: #1e1e24;
@@ -21,7 +29,7 @@
     /*dark slate blue */
     --accent2-color: #e9c46a;
     /*light golden yellow */
-    --heading-font: "Times New Roman", Arial, serif;
+    --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, san-serif;
 
 }
@@ -142,3 +150,214 @@ footer {
 }
 
 
+/************ copied css ***********/
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+}
+
+.navigation,
+header,
+main,
+body,
+footer {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+header,
+footer {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+}
+
+
+
+
+header {
+    margin: 1rem auto;
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    max-width: 840px;
+    border-radius: 0.5rem;
+}
+
+
+
+header nav ul {
+    list-style: none;
+}
+
+
+
+
+header nav a:hover {
+    color: greenyellow;
+    text-decoration: #055a05
+}
+
+
+header nav a {
+    display: block;
+    text-decoration: none;
+    color: navy;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: 1px solid rgb(0 0 0 /0.2);
+    background-color: #aaa;
+    border-radius: 0.5rem;
+    padding: 0.5em;
+    margin: 0.2rem;
+    align-items: center;
+
+}
+
+.active {
+    color: red;
+}
+
+
+
+
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+
+
+
+/****************HAMBURGER NAVIGATION*****************/
+
+
+/*****editing to initial work **************/
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 0.7;
+    background-color: var(--accent1-color);
+    color: #fff;
+}
+
+.hero article img {
+    float: right;
+    width: 125px;
+    border: 1px solid rgb(0 0 0 /0.2);
+    padding: 2px;
+    margin: 5px;
+    box-shadow: 0 0 30px;
+
+}
+
+.hero article {
+    position: absolute;
+    top: 90px;
+    width: 95%;
+    padding: 10px;
+    text-align: center;
+    opacity: 0.7;
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+
+.action {
+    display: flex;
+    background-color: green;
+    max-width: 840px;
+    margin: 10px auto;
+    border-radius: .5rem;
+    border: 1px solid rgb(0 0 0 /0.2);
+    padding: 1rem;
+    width: 100%;
+
+}
+
+.action form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 /0.2);
+    border-radius: 0.5rem;
+    background-color: red;
+    color: #eee;
+
+}
+
+.action fieldset {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1rem;
+    border: 1px solid rgb(0 0 0 /0.2);
+    padding: 1rem;
+}
+
+.adventure {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    background-color: #eee;
+    padding: 10px;
+    grid-gap: 20px;
+    max-width: 840px;
+    margin: 10px auto;
+
+}
+
+.adventure h3 {
+    display: flex;
+    grid-column: 1/7;
+    grid-row: 1/2;
+    background-color: var(--accent2-color);
+    place-content: center;
+}
+
+.history figure {
+    max-width: 100%;
+    height: auto;
+    padding: 20px;
+    align-items: center;
+    margin: 10px auto;
+}
+
+.history {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    align-items: center;
+    background-color: #eee;
+    padding: 10px;
+    grid-gap: 10px;
+    max-width: 840px;
+    margin: 10px auto;
+
+}
+
+.history h2 {
+    display: flex;
+    grid-column: 1/5;
+    grid-row: 1/2;
+    background-color: var(--accent2-color);
+    place-content: center;
+}
+
+.history p {
+    width: 100%;
+    height: auto;
+}

@@ -17,7 +17,7 @@
     }
 
     /******** NAVIGATION inside the media query in larger css ***/
-    .navigation {
+     .navigation {
         display: block;
         border-bottom: solid 1px #eee;
     }
@@ -32,5 +32,6 @@
 
     .navigation a {
         border: none;
-    }
+    } 
+        
 }

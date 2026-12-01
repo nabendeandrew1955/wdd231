@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
@@ -26,20 +28,21 @@
 
 <body>
     <header>
-        <figure>
-            <img src="images/nabzom.webp" alt="oscilloscope logo" width="100">
-        </figure>
-        <nav id="nav-bar" class="navigation">
-            <ul>
-                <li><a href="siteplan.html" class="active">Home</a></li>
-                <li><a href="products.html">Products & Services</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-            <button id="ham-btn" class="hamburger"></button>
-            
-        </nav>
-
+    <figure>
+        <img src="images/nabzom.webp" alt="oscilloscope logo" width="100">
+    </figure>
+        <button id="ham-btn" class="hamburger"></button>
     </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li><a href="site.html" aria-current="page">Home</a></li>
+            <li class="current"><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+        </ul>
+        <button id="ham-btn" class="hamburger"></button>
+
+    </nav>
+
     <main>
         <div class="hero">
             <img src="images/generator.webp" alt="generator">
@@ -51,7 +54,9 @@
                 <p>At Nabzo Electrical and Electronics Company Limited, We are passionate about providing trilling
                     and
                     unforgettable sales and after sales service experience to our esteemed customers. Our team of
-                    experienced personal is dedicated to ensuring unforgettable experience to our esteemed clients.</p>
+                    experienced personal is
+                    dedicated
+                    to ensuring unforgettable experience to our esteemed clients.</p>
             </article>
             <section class="action">
                 <h2>Scenarios</h2>

@@ -2,6 +2,7 @@ let d = new Date();
 document.getElementById("year").innerHTML = `&copy; ${d.getFullYear()}`;
 document.querySelector("#lastmodified").textContent = `lastmodification: ${document.lastModified}`;
 
+
 const navbutton = document.querySelector('#ham-btn');
 const navBar = document.querySelector('#nav-bar')
 
@@ -13,6 +14,7 @@ navbutton.addEventListener('click', () => {
     navBar.classList.toggle('show');
 
 });
+
 
 
 
