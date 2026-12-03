@@ -39,12 +39,61 @@
             <li class="current"><a href="products.html">Products</a></li>
             <li><a href="contact.html">Contacts</a></li>
         </ul>
-        <button id="ham-btn" class="hamburger"></button>
+        <button id="ham-btn" class="hamburger"></button> 
 
     </nav>
 
     <main>
+        <h1>Contact Us</h1>
+        <section>
+            <h2>Contact Information</h2>
+            <p>For inquiries, please reach out to us through the following channels:</p>
+            <ul>
+                <label for="contact-info">Contact Information:</label>
+                <li>Phone: <a href="tel:+256771652048">+256 771 652 048</a></li>
+                <li>Email: <a href="mailto:nmafabi@byupathway.edu">nmafabi@byupathway.edu</a></li>
+                <li>Address: <address>P.O Box 8989, Kampala, Uganda</address></li>  
+            </ul>
+        </section>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d9489.301325323642!2d32.61019691123828!3d0.31049906952236533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sug!4v1796333658748!5m2!1sen!2sug" width="350" height="350" allowfullscreen="" loading="lazy"></iframe>
+        <section class="form">
+            <h2>Client Information.</h2>
+            <form method="get" action="thankyou.html" class="nabs">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label>First Name*<input type="text" name="fname" id="fnmame" autocomplete="given-name" required
+                            title="enter your first name"></label>
+                    <label>Last Name*<input type="text" name="lname" id="lname" autocomplete="family-name" required
+                            title="enter your last name"></label>
+                    <label>Phone<input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="123555123"
+                            title="123555123" required></label>
+                    <label>Email<input type="email" name="email" id="email" autocomplete="email"
+                            placeholder="someone@byupathway.edu" required title="enter a valid email address"></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Business Information</legend>
+                    <label>Business / Organization<input type="text" name="title" id="title" autocomplete="organization-title"
+                            required pattern="[A-Za-z\s\-]{7,}"
+                            title="must contain atleast 7 characters(letters, hyphens, spaces only)"></label>
+                    <div>Membership Level</div>
+                    <label><input type="radio" name="Membership" id="1openButton1" value="Np">Np</label>
+                    <label><input type="radio" name="Membership" id="1openButton2" value="gold">Gold</label>
+                    <label><input type="radio" name="Membership" id="1openButton3" value="silver">Silver</label>
+                    <label><input type="radio" name="Membership" id="1openButton4" value="bronze">Bronze</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Business Description</legend>
+                    <label><textarea name="feedback" placeholder="feedback" title="business description" id="feedback" cols="50"
+                            rows="10" wrap="hard"></textarea></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Time Stamp</legend>
+                    <label>Application Date<input type="date" id="time" name="time"></label>
+                </fieldset>
+                <input type="submit" value="Register">
         
+            </form>
+        </section>
     </main>
     <footer>
         <p>
