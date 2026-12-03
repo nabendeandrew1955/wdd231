@@ -51,6 +51,8 @@ async function loadplaces() {
         const photo = document.createElement('img')
         photo.src = `${place.path}`
         photo.alt = place.Name
+        photo.width = 340
+        photo.height = 180
         photo.loading = "lazy"
         card.appendChild(photo)
         // build the title element

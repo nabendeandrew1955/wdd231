@@ -1,4 +1,33 @@
 @media only screen and (min-width:38rem) {
+
+    #company-grid div {
+    
+            grid-template-areas:
+                "photo Name"
+                "photo Address"
+                "photo Description"
+                "photo url";
+        }
+    
+    
+        .hamburger {
+            display: none;
+    
+        }
+    
+        header {
+            grid-template-columns: 24px auto;
+        }
+    
+        header,
+        main,
+        nav,
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+
     .hamburger {
         display: none;
 
@@ -35,3 +64,12 @@
     } 
         
 }
+
+
+
+
+
+
+
+
+
