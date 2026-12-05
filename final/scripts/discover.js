@@ -54,6 +54,7 @@ async function loadplaces() {
         photo.width = 340
         photo.height = 180
         photo.loading = "lazy"
+        photo.addEventListener("click", () => showstaff(place));
         card.appendChild(photo)
         // build the title element
         const title = document.createElement('h2');
@@ -77,6 +78,30 @@ async function loadplaces() {
     })
 }
 loadplaces();
+
+/******for dialog******************/
+// const showHere = document.querySelector("#showHere");
+const mydialog = document.querySelector("#mydialog");
+const mytitle = document.querySelector("#mydialog h2");
+const myclose = document.querySelector("#mydialog button");
+const myinfo = document.querySelector("#mydialog p");
+// myclose.addEventListener("click", () => mydialog.close());
+myclose.addEventListener("click", () => {
+    mydialog.close();
+});
+
+// ----- loop through the array of json items
+
+
+function showstaff(place) {
+    mydialog.showModal();
+    mytitle.innerHTML = place.Name;
+    myinfo.innerHTML = ` Name: ${place.Name}<br>Address: ${place.Address} <br>Phone: ${place.phone}`;
+}
+
+
+displayItems(places);
+
 
 
 
