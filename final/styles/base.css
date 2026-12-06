@@ -532,7 +532,7 @@ h2 {
     align-content: center;
     border: 1px solid #eee;
     border-radius: 6px;
-    background-color:var(--border-color);
+    background-color: var(--border-color);
 }
 
 /********experiment************/
@@ -545,13 +545,25 @@ h2 {
 
 /******** Dialog *************/
 
-#mydialog div {
+/* #mydialog div {
     display: grid;
     grid-template-columns: auto 44px;
-    background-color: #ddd;
+    background-color: var(--accent1-color);
+    color: #fff;
     padding: 5px;
     border-bottom: #aaa 1px solid;
     margin-bottom: 10px;
+
+} */
+
+#mydialog div {
+    display: grid;
+    grid-template-columns: auto 44px;
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 5px;
+    border-bottom: #aaa 1px solid;
+
 }
 
 #mydialog h2 {
@@ -563,7 +575,7 @@ h2 {
 
 #mydialog button {
     background-color: #f44336;
-    color: white;
+    color: crimson;
     border: 1px solid rgba(0, 0, 0, 0.3);
     box-shadow: 0 0 5px 10px #aaa;
     cursor: pointer;
@@ -583,6 +595,7 @@ h2 {
 #mydialog button:hover {
     background-color: #d32f2f;
 }
+
 
 button {
     margin: 1rem;
@@ -628,7 +641,7 @@ button:hover {
     font-weight: 700;
     border: 1px solid rgb(0 0 0 /0.2);
     border-radius: 0.5rem;
-    background-color:#eee;
+    background-color: #eee;
     color: crimson;
     list-style: none;
     text-decoration: none;
@@ -648,13 +661,14 @@ button:hover {
 }
 
 .law h1 {
-    
+
     padding: 16px;
     text-align: center;
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: #fff;
 }
+
 .law h2 {
 
     padding: 16px;
@@ -677,10 +691,11 @@ button:hover {
     text-align: center;
 
 }
+
 .law {
-background: #eee;
-border-radius: 10px;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-overflow: hidden;
-transition: transform 0.2s ease;
+    background: #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease;
 }
