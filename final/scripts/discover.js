@@ -69,8 +69,7 @@ async function loadplaces() {
         desc.innerHTML = `<strong>Description</strong>: ${place.Description}`;
         card.appendChild(desc);
         const link = document.createElement('h3');
-        link.innerHTML = `<a href="${place.url}" target="_blank" rel="noopener noreferrer" class="btn-website">
-                               Learn More</a>`;
+        link.innerHTML = `<a href="${place.url}" target="_blank" rel="noopener noreferrer" class="btn">Learn More</a>`;
         card.appendChild(link);
         gridContainer.appendChild(card);
 
