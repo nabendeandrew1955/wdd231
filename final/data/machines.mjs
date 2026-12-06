@@ -15,7 +15,7 @@ export const places = [
         "Address": "Mukono, Uganda",
         "phone": "+256 414 654321",
         "url": "https://www.tek.com/en/products/dc-power-supplies/variable-power-supply",
-        "Description": "",
+        "Description": "An adjustable power supply is a device that provides a variable output voltage and current, allowing users to customize the power delivery for specific applications. It is commonly used in laboratories, manufacturing, and research environments where precise control over electrical parameters is required.",
         "path": "images/adjustable-power-supply.webp",
         "membership": 2
     },
@@ -25,7 +25,7 @@ export const places = [
         "Address": "Kampala, Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.solarpowerworldonline.com/2020/03/01/solar-charge-controller/",
-        "Description": "",
+        "Description": "An electronic voltage and current regulator (available in PWM or higher-efficiency MPPT types) placed between solar panels and batteries to prevent overcharging, deep discharging, and reverse current flow.",
         "path": "images/charge-regulator-controller.webp",
         "membership": 3
     },
@@ -35,7 +35,7 @@ export const places = [
         "Address": "Hoima, Uganda",
         "phone": "+256 414 123456",
         "url": "https://in.solaxpower.com/blogs/wind-solar-energy-storage-the-future-of-renewable-energy.html",
-        "Description": "",
+        "Description": "A system that stores energy generated from wind and solar sources in batteries and converts it to usable electricity through an inverter. This allows for the efficient use of renewable energy even when the sun isn't shining or the wind isn't blowing.",
         "path": "images/energy-storage-system-with-battery-inverter.webp",
         "membership": 1
     },
@@ -44,7 +44,7 @@ export const places = [
         "Address": "Kasese, Rubirizi, Rukungiri & Kamwenge Districts, Western Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.ingco.com/products/power-tools/impact-drill",
-        "Description": "",
+        "Description": " A versatile handheld power tool that combines rotational drilling with a rapid concussive hammering action to bore cleanly through concrete, brick, masonry, wood, and metal.",
         "path": "images/impact-drill.webp",
         "membership": 3
     },
@@ -53,7 +53,7 @@ export const places = [
         "Address": "Fort Portal, Kabarole District, Western Uganda",
         "phone": "+256 414 123456",
         "url": "https://jiji.ug/272-solar-street-lights",
-        "Description": "",
+        "Description": "•  An all-in-one or split outdoor lighting fixture powered by an integrated photovoltaic panel and rechargeable battery, featuring automatic dusk-to-dawn sensors and weatherproof housing for roads, compounds, and security perimeters.",
         "path": "images/led-street-light.webp",
         "membership": 2
     },
@@ -62,7 +62,7 @@ export const places = [
         "Address": "Kabale District, Southwestern Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.aabtools.com/cat/power-tools/drills-and-fastening-tools/magnetic-drills",
-        "Description": "",
+        "Description": "A magnetic drill is a power tool that uses a strong magnetic base to hold the drill in place while drilling into metal surfaces. It is commonly used in industrial and construction applications where precision and stability are required.",
         "path": "images/magnetic-press-drill.webp",
         "membership": 1
     },
@@ -71,7 +71,7 @@ export const places = [
         "Address": "Naguru, Kampala, Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.solarpowerworldonline.com/2020/03/01/solar-charge-controller/",
-        "Description": "",
+        "Description": "An electronic voltage and current regulator (available in PWM or higher-efficiency MPPT types) placed between solar panels and batteries to prevent overcharging, deep discharging, and reverse current flow.",
         "path": "images/solar-charge-controller.webp"
     },
 
@@ -80,15 +80,16 @@ export const places = [
         "Address": "Kasese, Western Uganda",
         "phone": "+256414355000",
         "url": "https://africa.saj-electric.com/en-za/for-home?gad_source=1&gad_campaignid=24074715095&gbraid=0AAAABEQ6ZSeNedq-C7VRbbTuGzL_aWlNQ&gclid=CjwKCAiAoL_YBhAnEiwADSU8Ej7o3FNoJrwOECz81mCtwb1hvr1wuVjM0ebCfPoQd0ptyaRnuITYXxoCwVEQAvD_BwE",
-        "Description": "",
+        "Description": "A device that converts direct current (DC) from solar panels or batteries into alternating current (AC) for use in homes and businesses.",
         "path": "images/solar-inverter.webp"
     },
+    
     {
-        "Name": "Solar Inverter Battery System ",
+        "Name": "Solar Inverter Battery System",
         "Address": "Mbarara, Uganda",
         "phone": "+256 414 123456",
         "url": "https://africa.saj-electric.com/en-za/for-home?gad_source=1&gad_campaignid=24074715095&gbraid=0AAAABEQ6ZSeNedq-C7VRbbTuGzL_aWlNQ&gclid=CjwKCAiAoL_YBhAnEiwADSU8Ej7o3FNoJrwOECz81mCtwb1hvr1wuVjM0ebCfPoQd0ptyaRnuITYXxoCwVEQAvD_BwE",
-        "Description": "",
+        "Description": "An all-in-one or split outdoor lighting fixture powered by an integrated photovoltaic panel and rechargeable battery, featuring automatic dusk-to-dawn sensors and weatherproof housing for roads, compounds, and security perimeters.",
         "path": "images/solar-inverter-battery-system.webp"
     },
     {
@@ -96,7 +97,8 @@ export const places = [
         "Address": "Mbale , republic street, Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.google.com/search?q=solar+regulator&biw=1280&bih=559&sca_esv=7111384ad9a942e5&udm=2&sxsrf=AKL5yDhhJI3M1DEHG6KoVeWdb-oFkZ8-bw%3A1796283735601&ei=Vx0Ra9mWJLSM-d8PjLaUmA4&ved=2ahUKEwiZnuev3raYAxU0Rv4FHQwbBeMQ4dUDegQIBxAN&uact=5&oq=solar+regulator&gs_lp=Egtnd3Mtd2l6LWltZyIPc29sYXIgcmVndWxhdG9yMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEivUlCECVikSnACeACQAQSYAeMBoAH1HKoBBjAuMTkuMbgBA8gBAPgBAZgCEqACmBmoAgrCAgcQIxjJAhgnwgIGEAAYBxgewgIKEAAYgAQYigUYQ8ICChAjGMkCGOoCGCfCAgsQABiABBixAxiDAcICCBAAGIAEGLEDwgINEAAYgAQYigUYQxixA5gDCIgGAZIHBTIuOC44oAeKbrIHBTAuOC44uAeEGcIHBjItNi4xMsgHtgGACAE&sclient=gws-wiz-img",
-        "Description": "",
+        "Description": "An electronic voltage and current regulator (available in PWM or higher-efficiency MPPT types) placed between solar panels and batteries to prevent overcharging, deep discharging, and reverse current flow.",
+
         "path": "images/solar-regulator.webp"
     },
     {
@@ -104,7 +106,7 @@ export const places = [
         "Address": "MUYENGA Hill, Kampala, Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.google.com/search?q=three+phase+motor&biw=1280&bih=559&sca_esv=7111384ad9a942e5&sxsrf=AKL5yDhFxrvHDksyEwqwpbsTE6fvhH0DOQ%3A1796283610241&ei=2hwRa4CdDsqP-d8Pw62yoQo&udm=2&oq=three&gs_lp=Egxnd3Mtd2l6LXNlcnAiBXRocmVlKgoIABjJAhjwBRgnMgoQIxjJAhjwBRgnMgsQABiABBiKBRiRAjILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgsQABiABBiKBRiRAjIKEC4YgAQYigUYQzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIFEC4YgAQyBRAAGIAESKBDUIYKWKAxcAJ4AZABAJgB2gGgAfIVqgEFMC43Lje4AQHIAQD4AQGYAg2gApQTqAIQwgIKEAAYRxjWBBiwA8ICBxAjGLACGCfCAgYQABgWGB7CAgQQIxgnwgINECMYogcYngYY8AUYJ8ICDRAAGIAEGBQYhwIYsQPCAg0QABiABBiKBRhDGLEDwgINEAAYgAQYigUYQxjJA8ICEBAAGIAEGIoFGEMYsQMYgwHCAg0QIxjwBRieBhiiBxgnwgIQEC4YgAQYigUYQxjHARjRA8ICBxAjGOoCGCfCAg0QIxjJAhjwBRjqAhgnwgIHEC4Y6gIYJ8ICGhAAGIAEGIoFGJECGOcGGLQHGOoCGLQC2AEBwgIXEAAYgAQYigUYkQIY5wYY6gIYtALYAQHCAgoQIxjwBRjJAhgnwgILEAAYgAQYsQMYgwHCAg4QABiABBiKBRixAxiDAcICChAuGIAEGBQYhwLCAggQABiABBixA8ICCxAuGIAEGLEDGIMBmAMJ4gMFEgExIEDxBeSP-TfC8AjMiAYBkAYIugYGCAEQARgBkgcGMi4xLjEwoAfWlAGyBwYwLjEuMTC4B4ETwgcFMi01LjjIB5MBgAgB&sclient=gws-wiz-serp",
-        "Description": "",
+        "Description": "A three-phase motor is an electric motor that operates on three-phase power, commonly used in industrial applications for its efficiency and smooth operation.",
         "path": "images/three-phase-motor.webp"
     },
     {
@@ -112,7 +114,7 @@ export const places = [
         "Address": "KOLOLO, Kampala, Uganda",
         "phone": "+256 414 123456",
         "url": "https://www.solarpowerworldonline.com/2020/03/01/solar-charge-controller/",
-        "Description": "",
+        "Description": "A charge controller is a device that regulates the charging of a solar battery, preventing overcharging and ensuring optimal performance. It is an essential component in solar power systems, especially for 12V solar batteries used in street lighting applications. The charge controller monitors the battery voltage and adjusts the charging current accordingly, protecting the battery from damage and extending its lifespan.",
         "path": "images/solar-street-light-charge-controller-for-12v-solar-battery.webp"
     },
     {
