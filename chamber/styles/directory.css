@@ -68,9 +68,10 @@ header img {
     padding-bottom: 5px;
 }
 
+
 header span {
     font-size: 1.2rem;
-    color: #3D405B;
+    color: purple;
 }
 
 main {
@@ -328,17 +329,6 @@ header {
     font-weight: 700;
 }
 
-header img {
-    display: block;
-    width: 100%;
-    height: auto;
-    padding-bottom: 5px;
-}
-
-header span {
-    font-size: 1.2rem;
-    color: purple;
-}
 
 /****************HAMBURGER NAVIGATION*****************/
 
