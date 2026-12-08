@@ -143,7 +143,6 @@ async function loadCompanies() {
                             alt="${company.Name} logo" style="width: ${200}px; height: auto;
                             onerror="this.onerror=null; this.src='https://placehold.co/400x300?text=${encodeURIComponent(company.Name)}';"
                         >
-                        <div class="card-content">
                             <div class="card-header">
                                 <h2>${company.Name}</h2>
                                 <span class="badge ${membership.className}">${membership.label}</span>
