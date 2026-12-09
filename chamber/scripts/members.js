@@ -1,27 +1,5 @@
-/*<div class="container">
-    <article class="grid">
-        <section>
-            <h2>Pioneer Logistics LTD"</h2>
-            <div class="filter-container">
-                <img src="images/bus-front.svg" alt="" width="200" height="200">
-            </div>
-            <div class="card">
-                <h3>Address:</h3>
-                <p>808 Freight Way</p>
-                <h3>Phone:</h3>
-                <p>(555) 011-2233</p>
-                <h3>Description:</h3>
-                <p>Deals in heavy and light power equipment as well as after sales services.</p>
-                <h3>Membership Level:</h3>
-                <p>Silver</p>
-            </div>
-            <a href="//applianceworld.co.ug/" target="_blank">Details</a>
-        </section>
 
-    </article>
-</div>
 
-/************************************************separation*/
 
 const companies = [
     {

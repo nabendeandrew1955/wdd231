@@ -123,7 +123,7 @@ async function loadCompanies() {
         const theTitle = document.createElement('h2');
         const thename = document.createElement('p');
         thename.innerHTML = `<strong>Name:</strong> ${company.Name}`;
-        theTitle.innerHTML = `<strong>Title:</strong> ${company.Name}`;
+        theTitle.innerHTML = `<strong>Name:</strong> ${company.Name}`;
         //build the address
         const theaddress = document.createElement('address');
         theaddress.innerHTML = `<strong>Address:</strong> ${company.Address}`;
@@ -172,7 +172,6 @@ function showStuff(company) {
     mydialog.showModal();
     myinfo.innerHTML = `
          <p><strong>Address:</strong> ${company.Address}</p>
-         <p><strong>Description:</strong> ${company.Description}</p>
          <p><strong>Phone:</strong> ${company.phone}</p>
          <p><strong>Website:</strong> <a href="${company.url}" target="_blank">${company.url}</a></p>
          <p><strong>Membership Level:</strong> ${getMembershipDetails(company.membership).label}</p>
@@ -182,4 +181,8 @@ function showStuff(company) {
 const mydialog = document.querySelector("#mydialog");
 const mytitle = document.querySelector("#mytitle");
 const myinfo = document.querySelector("#myinfo");
+const myclose = document.querySelector("#myclose");
+myclose.addEventListener("click", () => {
+    mydialog.close();
+});
 
